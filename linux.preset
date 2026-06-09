@@ -1,0 +1,15 @@
+ALL_config="/etc/mkinitcpio.conf"
+ALL_kver="/boot/vmlinuz-linux"
+
+PRESETS=('default' 'fallback')
+
+# Standard UKI
+default_uki="/boot/EFI/Linux/arch-linux.efi"
+
+# Fallback UKI (No autodetect, contains all drivers)
+fallback_options="-S autodetect"
+fallback_uki="/boot/EFI/Linux/arch-linux-fallback.efi"
+
+
+
+
