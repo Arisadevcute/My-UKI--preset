@@ -1,0 +1,11 @@
+ALL_config="/etc/mkinitcpio.conf"
+ALL_kver="/boot/vmlinuz-linux-lts"
+
+PRESETS=('default' 'fallback')
+
+# Standard LTS UKI
+default_uki="/boot/EFI/Linux/arch-linux-lts.efi"
+
+# Fallback LTS UKI
+fallback_options="-S autodetect"
+fallback_uki="/boot/EFI/Linux/arch-linux-lts-fallback.efi"
